@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Analytics & Security Monitor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <div class="icon-shield"></div>
+                <h1>Security<span class="highlight">Monitor</span></h1>
+            </div>
+            <div class="status-badge" id="systemStatus">
+                <span class="dot"></span> System Idle
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <!-- Control Panel -->
+            <section class="control-panel">
+                <div class="card intro-card">
+                    <h2>C++ Engine Control</h2>
+                    <p>Execute the high-performance C++ backend to parse logs and detect brute-force attacks in real-time.</p>
+                    <button id="runAnalysisBtn" class="primary-btn">
+                        <span class="btn-text">Run Security Scan</span>
+                        <div class="loader" id="btnLoader"></div>
+                    </button>
+                </div>
+                
+                <div class="card stats-summary">
+                    <div class="stat-item">
+                        <h3>Total Alerts</h3>
+                        <div class="stat-value text-red" id="totalAlerts">0</div>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Unique IPs</h3>
+                        <div class="stat-value text-blue" id="uniqueIPs">-</div>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Process Time</h3>
+                        <div class="stat-value text-green" id="processTime">0ms</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                
+                <!-- Heavy Hitters (Top IPs) -->
+                <section class="card top-ips-card">
+                    <div class="card-header">
+                        <h2>Top Traffic Sources (Heavy Hitters)</h2>
+                        <span class="tag">Min-Heap Algorithm</span>
+                    </div>
+                    <div class="chart-container" id="topIPsList">
+                        <div class="empty-state">Run analysis to view data</div>
+                    </div>
+                </section>
+
+                <!-- Security Alerts Feed -->
+                <section class="card alerts-card">
+                    <div class="card-header">
+                        <h2>Live Threat Detection</h2>
+                        <span class="tag red">Sliding Window</span>
+                    </div>
+                    <div class="alerts-feed" id="alertsFeed">
+                        <div class="empty-state">No threats detected yet</div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "loganalyticsmonitor",
+  "version": "1.0.0",
+  "description": "This project is a high-performance log analysis tool designed to efficiently process server logs, identify high-traffic IP addresses, and detect potential security threats (brute-force attacks) in real-time. It is built using modern C++ (C++17) and relies solely on standard STL containers for maximum portability and performance.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
